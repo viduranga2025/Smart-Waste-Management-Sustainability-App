@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>EcoTrack Pro - Smart City</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="logo">
+            <i class="fa-solid fa-recycle"></i>
+            <h1>EcoTrack<span>PRO</span></h1>
+        </div>
+        <div class="notif">
+            <i class="fa-solid fa-bell"></i>
+            <span class="badge" id="notifBadge" style="display:none;"></span>
+        </div>
+    </header>
+
+    <main class="app-content">
+        <div class="map-container">
+            <div id="truckMarker" class="truck-marker">
+                <i class="fa-solid fa-truck-pickup"></i>
+            </div>
+            <p class="map-label">Live Truck Route - Sector 4</p>
+            <div class="eta-bubble">ETA: <span id="etaTime">12</span>m</div>
+        </div>
+
+        <section class="section-container">
+            <h3><i class="fa-solid fa-trash-can"></i> My Bin Status</h3>
+            <div class="bin-card">
+                <div class="bin-progress">
+                    <div id="binFill" class="fill" style="width: 75%;"></div>
+                </div>
+                <div class="bin-meta">
+                    <p id="binText">Your Bin is <strong>75% Full</strong></p>
+                    <button onclick="requestPickup()" id="pickupBtn">Request Pickup</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="points-card">
+            <div class="points-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+            <div class="points-info">
+                <h4>Eco-Points: <span id="userPoints">450</span></h4>
+                <small>Rank: <span class="rank-badge">Green Warrior</span></small>
+            </div>
+            <i class="fa-solid fa-chevron-right more-icon"></i>
+        </div>
+
+        <section class="section-container">
+            <h3><i class="fa-solid fa-calendar-day"></i> Weekly Schedule</h3>
+            <div class="day-list">
+                <div class="day-item active">
+                    <span class="day">MON</span>
+                    <span class="type">Organic</span>
+                </div>
+                <div class="day-item">
+                    <span class="day">WED</span>
+                    <span class="type">Plastic</span>
+                </div>
+                <div class="day-item">
+                    <span class="day">FRI</span>
+                    <span class="type">Paper</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <div class="nav-item active"><i class="fa-solid fa-house-chimney"></i></div>
+        <div class="nav-item"><i class="fa-solid fa-map-location-dot"></i></div>
+        <div class="nav-item"><i class="fa-solid fa-circle-plus"></i></div>
+        <div class="nav-item"><i class="fa-solid fa-user-gear"></i></div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
